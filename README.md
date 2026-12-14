@@ -2,7 +2,7 @@
 everything is a damn wip dammit
 
 <p align="center">
-<img width="330" alt="45" src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif" />
+<img width="99" alt="45" src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif" />
 
 <p align="center">
 " This action will have coɲseqųeŋces.. 🦋"
