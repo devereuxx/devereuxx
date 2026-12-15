@@ -1,7 +1,5 @@
 <p align="center">
-everything is a damn wip dammit!!!
-
-<img width="888" height="376" alt="8178" src="https://github.com/user-attachments/assets/8c7dbf0d-9089-42d7-9cea-ad52fda0b442" />
+<img width="780" alt="8178" src="https://github.com/user-attachments/assets/8c7dbf0d-9089-42d7-9cea-ad52fda0b442" />
 
 
   <p align="center">
@@ -11,4 +9,4 @@ everything is a damn wip dammit!!!
   <p align="center">
 ⋮𓂃🪶℘‎ꫂᥬᩤ
 <p align="center">
-" This action will have coɲseqųeŋces.. 🦋"
+ ★
