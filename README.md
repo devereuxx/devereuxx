@@ -4,6 +4,9 @@
 <p align="center">
 ${\textsf{\color{#719AAEFF}sign my new ata!!}}$
 
+<img width="888" height="534" alt="8179" src="https://github.com/user-attachments/assets/9bc37bd5-788a-49fe-aff0-6858c2e73807" />
+
+
   <p align="center">
 <a href="https://deidoesart.atabook.org/"><img src="https://pixelsafari.neocities.org/misc/userbox/fanfic.jpg" alt="description"></a>
 
