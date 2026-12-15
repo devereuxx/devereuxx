@@ -2,6 +2,9 @@
 <img width="600" alt="078" src="https://github.com/user-attachments/assets/8c7dbf0d-9089-42d7-9cea-ad52fda0b442" />
 
 <p align="center">
+${\textsf{\color{#719AAEFF}follow main @DeiDoesArt}}$
+
+<p align="center">
 ${\textsf{\color{#719AAEFF}sign my new ata!!}}$
 
 <p align="center">
