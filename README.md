@@ -8,5 +8,8 @@ ${\textsf{\color{#719AAEFF}follow my main}}$
 ${\textsf{\color{#557792FF}sign my new ata!!}}$
 
 <p align="center">
+${\textsf{\color{#557792FF}⡞⠳⣄⣀⣠⠞⢷ ֹ}}$
+
+<p align="center">
 <a href="https://deidoesart.atabook.org/"><img width="360" alt="8179" src="https://github.com/user-attachments/assets/9bc37bd5-788a-49fe-aff0-6858c2e73807" alt="description"></a>
 
